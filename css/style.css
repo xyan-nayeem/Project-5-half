@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+ margin: 0;
+ padding: 0;
+ line-height: 0.8;
+}
+.nav-item {
+ font-size: 14px;
+ font-weight: 500;
+ 
+}
+.navbar{
+    /* padding-top: 20px;  */
+}
+.nav-item{
+    position: relative;
+    
+}
+.nav-item::after{
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    height: 3px;
+    width:30px ;
+    background-color: black;
+    content: "";
+    opacity: 1;
+}
+.nav-item::after:hover{
+    opacity: 1 ;
+    
+}
+.nav-link {
+
+gap: 20px;
+}
+.gap{
+    gap: 30px;
+}
+.navbar-brand{
+    padding:0 20px;
+}
+
+
+
+.Icon-gap{
+    gap: 20px;
+    display: flex;
+    color: aliceblue;
+}
+.Icon-gap .Icon a{
+    color:#222222;
+}
+#banner-part{
+    padding: 100px;
+}
+.pictwo{
+    width:100% ;
+}
+.picone{
+    width:100% ;  
+}
+.section-row {
+ margin-top: 20px;
+ /* gap: 20px; */
+ justify-content: space-between;
+}
+.picthree{
+    width: 100%;
+}
+#product{
+    padding: 100px;
+}
+.text{
+    padding-bottom: 30px;
+}
+.text span{
+    font-size: 35px;
+    font-weight: 700;
+}
+.product-link ul {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+.product-link ul a {
+ color: #222222;
+}
+.product-link{
+    padding-bottom: 50px;
+}
+.modelone{
+    width: 100%;
+
+    
+}
+.modeltwo{
+    width: 100%;
+    
+}
+.card{
+    background-color: black;
+    padding: 15px 20px ;
+    text-align: center;
+    color: #ffff;
+    position: absolute;
+    bottom: 86px;
+    left: 0;
+    width: 100%; 
+  opacity: 0;
+  /* display: block; */
+   transition: .7s;
+}
+.card a{
+    color: #ffff;
+}
+.about{
+    position: relative;
+}
+.about:hover .card{
+    opacity: 1;
+   
+}
